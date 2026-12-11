@@ -1,0 +1,1 @@
+CREATE TABLE app_state (id INT PRIMARY KEY, payload LONGTEXT NOT NULL);
